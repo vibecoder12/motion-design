@@ -1,0 +1,47 @@
+# OS-specific files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+.thumbnail
+.gemini/
+
+# Large video assets and frame extractions
+uploads/
+ref/
+3d2x/
+3dm/
+ai/
+b44/
+b44sc/
+cards/
+cards2/
+film/
+film2/
+film3/
+film4/
+frames/
+fx/
+fx2/
+fx3/
+fx4/
+fxe/
+fxe2/
+fxe3/
+fxnx/
+fxs/
+fxs2/
+key/
+key2/
+key3/
+key4/
+key5/
+mt/
+mtl/
+orb/
+ppty/
+scraps/
+screens/

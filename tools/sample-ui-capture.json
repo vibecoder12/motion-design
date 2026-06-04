@@ -1,0 +1,74 @@
+{
+  "url": "https://app.example.com/alerts",
+  "capturedAt": "2026-06-03T12:06:00.000Z",
+  "viewport": { "w": 1512, "h": 982, "dpr": 2 },
+  "rootSize": { "w": 600, "h": 720 },
+  "fonts": ["\"Inter\", -apple-system, sans-serif", "\"SF Mono\", monospace"],
+  "colors": [
+    { "color": "rgb(26, 26, 26)", "count": 41 },
+    { "color": "rgb(5, 150, 105)", "count": 12 },
+    { "color": "rgb(246, 241, 231)", "count": 8 },
+    { "color": "rgba(0, 0, 0, 0.08)", "count": 6 }
+  ],
+  "assets": [
+    "https://app.example.com/assets/bell-3d.png",
+    "https://app.example.com/assets/news-thumb.png"
+  ],
+  "tree": {
+    "tag": "div",
+    "class": "alerts-panel",
+    "rect": { "x": 0, "y": 0, "w": 600, "h": 720 },
+    "styles": {
+      "display": "flex",
+      "flexDirection": "column",
+      "backgroundColor": "rgb(246, 241, 231)",
+      "borderTopLeftRadius": "20px",
+      "borderTopRightRadius": "20px",
+      "boxShadow": "0px 24px 60px -20px rgba(20, 30, 25, 0.42)",
+      "fontFamily": "\"Inter\", -apple-system, sans-serif"
+    },
+    "children": [
+      {
+        "tag": "header",
+        "class": "panel-header",
+        "rect": { "x": 0, "y": 0, "w": 600, "h": 96 },
+        "styles": {
+          "display": "flex",
+          "alignItems": "center",
+          "gap": "16px",
+          "paddingTop": "24px", "paddingRight": "26px", "paddingBottom": "22px", "paddingLeft": "26px",
+          "backgroundImage": "radial-gradient(130% 120% at 100% 0%, rgb(247, 231, 212) 0%, rgb(246, 240, 230) 58%)"
+        },
+        "children": [
+          {
+            "tag": "img",
+            "rect": { "x": 26, "y": 24, "w": 50, "h": 50 },
+            "styles": { "filter": "drop-shadow(0px 6px 10px rgba(20, 80, 40, 0.28))" },
+            "src": "https://app.example.com/assets/bell-3d.png"
+          },
+          {
+            "tag": "div",
+            "rect": { "x": 92, "y": 28, "w": 300, "h": 44 },
+            "children": [
+              {
+                "tag": "h2",
+                "text": "Smart Alerts",
+                "rect": { "x": 92, "y": 28, "w": 220, "h": 30 },
+                "styles": {
+                  "fontSize": "25px", "fontWeight": "700", "color": "rgb(26, 26, 26)",
+                  "letterSpacing": "-0.25px", "lineHeight": "30px"
+                }
+              },
+              {
+                "tag": "p",
+                "text": "AI-powered monitoring",
+                "rect": { "x": 92, "y": 58, "w": 180, "h": 18 },
+                "styles": { "fontSize": "15px", "color": "rgb(111, 106, 97)" }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
